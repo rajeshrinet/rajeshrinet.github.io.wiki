@@ -11,7 +11,7 @@ We only walked a little bit. The next stop was Downham market and we decided to 
 ### Littleport to King's Lynn
 Very clouday day on 28 Nov - could not walk on the dikes - shoes will get wet too quick. so walked on the road! 
 
-We waved Bye to the river and walked in the village of Southery. From there took a bus to King's Lynn
+We waved Bye to the river and walked in the village of Southery. From there took a bus to King's Lynn. 
 
 
 ### King's Lynn
